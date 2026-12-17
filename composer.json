@@ -15,11 +15,11 @@
     }
   ],
   "require": {
-    "php": ">=8.4",
+    "php": ">=8.5",
     "h4kuna/data-type": "^4.0"
   },
   "require-dev": {
-    "nette/tester": "^2.5",
+    "nette/tester": "^2.5.7",
     "phpstan/phpstan": "^2.1",
     "phpstan/phpstan-deprecation-rules": "^2.0",
     "phpstan/phpstan-strict-rules": "^2.0",

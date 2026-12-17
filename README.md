@@ -12,7 +12,7 @@ Public holidays and workdays for the Czech Republic and Slovakia.
 
 ## Installation
 
-Requires PHP 8.4 or newer.
+Requires PHP 8.5 or newer.
 
 ```sh
 composer require h4kuna/workdays
